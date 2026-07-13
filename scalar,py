@@ -1,0 +1,6 @@
+import numpy as np
+
+scalar = np.array(10)
+
+print("Scalar:")
+print(scalar)
